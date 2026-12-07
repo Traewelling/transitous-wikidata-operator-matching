@@ -189,8 +189,6 @@ motis_id,name
 12784,Schlepp- und Fährgesellschaft Kiel mbh (SFK)
 12842,HarzBus GbR
 12856,die linie
-12869,ARRIVA_ZL
-12871,Aachener Straßenbahn und Energieversorgungs-AG
 12879,WestVerkehr GmbH
 12882,Hartmann
 12883,Scherer Reisen Omnibus Gesellschaft mbH
@@ -414,7 +412,6 @@ motis_id,name
 237,SOLEA
 2372,ARGE Sallwey-Frölich-Brundig
 241,Barnimer Busgesellschaft mbH
-243,Aachener Straßenbahn und Energieversorgungs-AG
 246,Verkehrsgesellschaft Teltow-Fläming mbH
 2480,Hülsmann Reisen
 2505,Regionalverkehre Start Deutschland (Niedersachsen-Mitte)
@@ -1073,18 +1070,11 @@ HŽ,HŽ Putnicki prijevoz
 IDFM:1046,Transilien
 IDFM:71,RER
 IDFM:93,TER
-IFF:ARRIVA,Arriva
 IFF:BN,Blauwnet
 IFF:BRENG,Breng
 IFF:DB,DB
-IFF:EB,Eurobahn
-IFF:EU SLEEPER,Eu Sleeper
-IFF:NMBS,NMBS
-IFF:NS,NS
-IFF:NS INT,NS Int
 IFF:RNET,R-net
 IFF:RRREIS,RRReis
-IFF:VIAS,VIAS
 ILE,ILEVIA
 INN:Authority:INN_ID,Innlandstrafikk
 ISERE:Operator:d92e5b0a-96fe-42a8-bfb0-63ae57403922,REGION - cars Région Isère
