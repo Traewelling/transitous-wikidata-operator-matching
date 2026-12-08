@@ -35,7 +35,6 @@ Q569042,Ansbacher Bäder und Verkehr
 Q589749,Anton Graf GmbH
 Q120362838,ARGE Nahverkehrsgesellschaft Merzig-Wadern
 Q647991,Argo Reederei
-Q2581356,Arriva Personenvervoer Nederland
 Q64212458,Arverio Baden-Württemberg
 Q64212479,Arverio Bayern
 Q30644989,Arverio Deutschland GmbH
@@ -263,7 +262,6 @@ Q1366149,Erzgebirgsbahn
 Q1367709,Eska Stiftlandkraftverkehr
 Q1276275,Euregio Verkehrsschienennetz
 Q589575,Eurobahn
-Q112134716,European Sleeper
 Q1378688,Euskirchener Kreisbahnen
 Q1378919,Eutin-Lübecker Eisenbahn
 Q1341488,EWN Entsorgungswerk für Nuklearanlagen
@@ -566,7 +564,6 @@ Q880836,Nassauische Staatsbahn
 Q1965950,Nassauische Touristik-Bahn
 Q1965954,Nassauische Verkehrs-GmbH
 Q1997636,NBE nordbahn Eisenbahngesellschaft mbH & Co. KG
-Q23076,Nederlandse Spoorwegen
 Q1647244,Neißeverkehr
 Q558401,Netinera
 Q1979679,Neue Pellwormer Dampfschiffahrtsgesellschaft
@@ -588,7 +585,6 @@ Q1544230,Norddeutsche Verkehrsbetriebe
 Q478402,Nordhausen-Wernigeroder Eisenbahn-Gesellschaft
 Q1998120,Nordic Rail Service
 Q314293,NordWestBahn
-Q839488,NS International
 Q612771,NSB Niederelbe Schiffahrtsgesellschaft
 Q2009186,Oberbergische Verkehrsgesellschaft
 Q2009431,Oberelbische Verkehrsgesellschaft Pirna-Sebnitz
@@ -798,7 +794,6 @@ Q1725178,Seereederei Frigga
 Q66545513,Seitter Reise- und Verkehrsgesellschaft
 Q2269882,Senator Aviation Charter
 Q4356876,Senator Lines
-Q524255,SNCB-NMBS
 Q2309987,Spiekerooger Inselbahn
 Q1268788,Spreewaldbahn
 Q2313555,Spremberger Stadtbahn
@@ -1220,3 +1215,4 @@ Q156013,Eurostar
 Q111700725,Bee Network
 Q1795880,Kölner VB
 Q152186,Stadtwerke Bonn
+Q524255,SNCB
