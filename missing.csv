@@ -166,7 +166,6 @@ motis_id,name
 12171,Bus Stadtwerke Baden-Baden
 12173,KVIPVH
 1219,Viking Line
-12211,Rheinbahn MetroBus
 12216,Heidekreis
 12217,RVHI Regionalverkehr Hildesheim GmbH
 12218,SVHI Stadtverkehr Hildesheim GmbH
@@ -766,8 +765,6 @@ motis_id,name
 7912,Rheinfähre Altrip
 7921,Stadtwerke Eberbach
 7922,Stadtwerke Lampertheim
-7926,PalatinaBus GmbH
-7927,Busverkehr-Rhein-Neckar
 793,Busbetrieb Olten-Gösgen-Gäu
 7931,Verkehrsgesellschaft Untermain
 7932,Verkehrsgesellschaft Gersprenztal/Sauter
@@ -905,7 +902,6 @@ motis_id,name
 8635,Omnibus Sauter
 8638,HLB Hessenbus Hofheim
 8639,Stadtwerke Verkehrsgesellschaft Frankfurt
-8641,HEAG Mobilo
 8648,Omnibusbetrieb Heuser GmbH
 8649,Becker und Bender Busverkehr GbR
 865,Autoverkehr RhB
@@ -973,7 +969,6 @@ motis_id,name
 8891,Magdeburger Verkehrsbetriebe
 8896,Hallesche Verkehrs-AG
 89,N-Bus GmbH
-8931,Saarbahn GmbH
 8938,Saar-Mobil GmbH
 8939,Baron Reisen GmbH
 8943,Lay Reisen - on Tour GmbH
