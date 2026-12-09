@@ -176,7 +176,6 @@ motis_id,name
 1249,Bentheimer Eisenbahn
 12521,Regionalverkehre Start Deutschland GmbH Mitteldeutschland
 126,W. Giese Nachf. Omnibusbetrieb GmbH
-12622,SNCB
 12634,Ceske Drahy
 12638,NordWestBahn
 12683,Regionalverkehre Start Deutschland GmbH Unterelbe
@@ -496,7 +495,6 @@ motis_id,name
 50-1-7778084-NXMT,Tyne and Wear Metro
 50-1-7778462-ANEA,Arriva North East
 50-1-7778462-YCST,Coastliner
-50-1-7778465-BNSM,Bee Network
 50-1-7778468-GHCT,Gateshead Central Buses
 50-1-7778481-MCGL,McGill's Bus Service
 50-1-7778482-METL,Metrolink
@@ -508,11 +506,9 @@ motis_id,name
 50-1-7778505-AINT,Aintree Coachlines
 50-1-7778508-AMSY,Arriva North West
 50-1-7778549-TRDU,Xplore Dundee
-50-1-7778550-BNDB,Bee Network
 50-1-7778567-HDGS,Hodgsons
 50-1-7778580-SWCT,Wigtownshire Community Transport
 50-1-7778604-MBLB,Midland Bluebird
-50-1-7778634-BNML,Bee Network
 50-1-7778649-WCMO,West Coast Motors
 50-1-7778708-NCTG,Community Transport Glasgow
 50-1-7778753-SPTU,SPT Subway
@@ -759,8 +755,6 @@ motis_id,name
 7912,Rheinfähre Altrip
 7921,Stadtwerke Eberbach
 7922,Stadtwerke Lampertheim
-7926,PalatinaBus GmbH
-7927,Busverkehr-Rhein-Neckar
 793,Busbetrieb Olten-Gösgen-Gäu
 7931,Verkehrsgesellschaft Untermain
 7932,Verkehrsgesellschaft Gersprenztal/Sauter
@@ -776,8 +770,6 @@ motis_id,name
 796,Berliner Verkehrsbetriebe
 7960,Stadtwerke Pirmasens
 7961,Stadtwerke Zweibrücken
-7969,Kölner VB
-7971,Stadtwerke Bonn
 7972,RSVG
 7973,OVAG
 7974,Meckenheim
@@ -898,7 +890,6 @@ motis_id,name
 8635,Omnibus Sauter
 8638,HLB Hessenbus Hofheim
 8639,Stadtwerke Verkehrsgesellschaft Frankfurt
-8641,HEAG Mobilo
 8648,Omnibusbetrieb Heuser GmbH
 8649,Becker und Bender Busverkehr GbR
 865,Autoverkehr RhB
@@ -963,10 +954,7 @@ motis_id,name
 8888,THÜSAC
 8889,Regionalbus Leipzig GmbH
 889,Verkehrsbetriebe Biel
-8891,Magdeburger Verkehrsbetriebe
-8896,Hallesche Verkehrs-AG
 89,N-Bus GmbH
-8931,Saarbahn GmbH
 8938,Saar-Mobil GmbH
 8939,Baron Reisen GmbH
 8943,Lay Reisen - on Tour GmbH
@@ -1053,8 +1041,6 @@ EAV,Eav srl - Divisione Ferrovia
 EBS,EBS
 EC,Easyjet Europe
 ENV,Envia
-ER,Eurostar
-ES,Eurostar
 Fablio,Keolis chateau-thierry
 FLI:Authority:FlixMobility,FlixBus
 FLT:Authority:FLT,Flytoget
@@ -1102,13 +1088,10 @@ OP10,M & H Coaches
 OP101,Select Bus Services
 OP103,National Express Coventry
 OP108,Arriva Midlands
-OP10924,Bee Network
-OP11023,Bee Network
 OP12112,Stagecoach East Midlands
 OP12475,Stagecoach South
 OP131,Notts and Derby
 OP135,Diamond Bus East Midlands
-OP13829,Bee Network
 OP14154,Airport Bus Express
 OP14161,London Underground (TfL)
 OP14163,London Docklands Light Railway - TfL
