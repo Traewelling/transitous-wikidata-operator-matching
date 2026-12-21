@@ -13,6 +13,7 @@ motis_id,motis_name,wikidata_id
 10930,enno,Q22674548
 10931,metronom,Q265228
 605,NordWestBahn,Q314293
+12638,NordWestBahn,Q314293
 606,metronom Eisenbahngesellschaft mbH,Q265228
 607,erixx,Q1354909
 608,cantus Verkehrsgesellschaft,Q1033911
@@ -24,8 +25,11 @@ motis_id,motis_name,wikidata_id
 10375,S-Bahn Hamburg,Q99869216
 12681,DB Fernverkehr AG,Q452140
 1322,DB Fernverkehr (Codesharing),Q452140
+969,eurobahn,Q589575
 2155,eurobahn,Q589575
+2156,eurobahn,Q589575
 2456,eurobahn,Q589575
+11049,Eurobahn,Q589575
 13221,"Bus SEV, nur Abellio, DB Regio, Go-Ahead",null
 554,üstra Hannoversche Verkehrsbetriebe AG,Q265625
 11,Schweizerische Bundesbahnen SBB,Q83835
@@ -108,15 +112,18 @@ L7____,SBB GmbH,Q1254047
 1,ASPO SPA,Q14523772
 01,OEBB Personenverkehr AG Kundenservice,Q83822
 2,Astuce,Q3537964
+760,Astuce,Q3537964
 02,WESTbahn Management GmbH,Q266280
 3,Akureyri,null
 03,Raaberbahn AG GYSEV Zrt.,Q181697
 4,Wiener Linien GmbH & Co KG,Q668849
 5,Impulsyon,Q2990057
+LA_ROCHE_SUR_YON:Operator:5,Impulsyon,Q2990057
 6,CAT,Q694029
 6,Ville de Luxembourg - Service Autobus,Q2872530
 7,Transvilles,Q664399
 9,Artis,Q664399
+Keolis,Keolis,Q664399
 12,Österreichische Postbus AG,Q14912709
 14,Blaguss Reisen GmbH,Q881089
 16,Dr. Richard Verkehrsbetrieb GmbH & Co KG,Q1254031
@@ -125,6 +132,7 @@ L7____,SBB GmbH,Q1254047
 21,ZuklinBus GmbH,Q125416357
 22,Appenzeller Bahnen (ab),Q247358
 25,Verkehrsbetrieb LIECHTENSTEINmobil,Q172652
+805,Verkehrsbetrieb LIECHTENSTEINmobil,Q172652
 26,Dr. Richard NÖ GmbH & Co KG,Q1254031
 28,Tursib,Q1477885
 29,Stadtbus Dornbirn,Q2326978
@@ -165,12 +173,14 @@ L7____,SBB GmbH,Q1254047
 81____,Österreichische Bundesbahnen,Q83822
 82,Schweizerische Südostbahn (sob),Q676639
 83,Trenitalia,Q286650
+TI,Trenitalia,Q286650
 84,Stadtverkehrsgesellschaft mbH Frankfurt (Oder),Q2328353
 85,Schweizerische Bundesbahnen,Q83835
 86,Zentralbahn,Q190208
 87,Société Nationale des Chemins de fer Français,Q13646
 87_LEX,Société Nationale des Chemins de fer Français,Q13646
 87_SIB,SIBRA,Q3488417
+SIBRA,SIBRA,Q3488417
 88,Dopravný podnik Bratislava,Q685601
 91,Sonstige Verkehrsunternehmen,null
 92,Havelbus Verkehrsgesellschaft mbH,Q1591492
@@ -182,6 +192,7 @@ L7____,SBB GmbH,Q1254047
 109,Österreichische Postbus AG - W (Tamsweg),Q14912709
 110,Österreichische Postbus AG - W (Zell am See),Q14912709
 106,Verkehr und Wasser GmbH (VWG),Q2516086
+12114,Verkehr und Wasser GmbH (VWG),Q2516086
 111,Luxtram,Q108822589
 112,liO Occitanie 12,Q55597931
 121,Delmenhorst-Harpstedter Eisenbahn GmbH,Q1184518
@@ -302,6 +313,7 @@ L7____,SBB GmbH,Q1254047
 10492,THURBO,Q432448
 10785,SBB,Q83835
 10853,Mitteldeutsche Regiobahn,Q33895860
+8654,Erfurter Bahn,Q1350200
 10866,Erfurter Bahn Express,Q1350200
 10867,Bodensee-Oberschwaben-Bahn,Q889679
 10898,Meridian,Q812270
@@ -380,6 +392,7 @@ L7____,SBB GmbH,Q1254047
 14784,SBG-Freiburg,Q187629
 14785,SBG-Villingen,Q187629
 14786,SBG-Waldshut,Q187629
+sbg034,Südbadenbus,Q187629
 13666,Westpfalz,Q68308888
 14428,Vorderpfalz,Q68308888
 14802,DB Regio Bus Mitte GmbH H/BW,Q68308888
@@ -432,10 +445,67 @@ OP13829,Bee Network,Q111700725
 10382,vogtlandbahn - Die Länderbahn GmbH DLB,Q315339
 10705,Regionale Verkehrsbetriebe Schaffhausen,Q18683467
 10846,SDG Sächsische Dampfeisenbahngesellschaft mbH,Q2378451
+1249,Bentheimer Eisenbahn,Q818256
 10847,Bentheimer Eisenbahn,Q818256
 10851,City-Bahn Chemnitz,Q1093772
 10861,EVB ELBE-WESER GmbH,Q1311594
 10865,Freiberger Eisenbahngesellschaft,Q1399165
+8875,Harzer Schmalspurbahnen,Q481535
 10875,Harzer Schmalspurbahn,Q481535
 10887,Berchtesgadener Land Bahn,Q793203
 10904,Mecklenburgische Bäderbahn Molli,Q28053964
+10256,Verkehrsgesellschaft Vorpommern-Rügen,Q23787863
+10291,Kombus,Q1779744
+10300,Werrabus,Q15854112
+10358,Dessauer Verkehrs- und Eisenbahngesellschaft,Q1200905
+10924,Sächsisch-Oberlausitzer Eisenbahngesellschaft,Q160404
+10966,erixx,Q1354909
+1185,Schrage Reisen,Q1546795
+12109,Schrage Reisen,Q1546795
+685,Lüchow-Schmarsauer Eisenbahn,Q1317507
+12062,Lüchow-Schmarsauer Eisenbahn,Q1317507
+12089,Sylter Verkehrsgesellschaft,Q2373957
+12236,rebus,Q39429087
+12856,die linie,Q105840340
+12894,Schwäbische Alb-Bahn,Q104903413
+13502,Vetter Verkehrsbetriebe,Q15852775
+13654,Schmetterling Reisen,Q121444835
+14422,Stadtverkehr Friedrichshafen,Q2328325
+1750,Verkehrsbetriebe Bachstein,Q1451821
+2150,Verkehrsgesellschaft Landkreis Osnabrück,Q2516284
+13137,Verkehrsgesellschaft Landkreis Osnabrück,Q2516284
+2205,Personenverkehrsgesellschaft Altmarkkreis Salzwedel mbH,Q125490194
+2606,Weihrauch Uhlendorff GmbH,Q126118366
+3086,BördeBus Verkehrsgesellschaft,Q1801900
+50-1-OId_FLIX-FLIX,FlixBus,Q1881378
+838,Flixbus,Q1881378
+FLI:Authority:FlixMobility,FlixBus,Q1881378
+OP5051,FlixBus,Q1881378
+751,Hanseatische Eisenbahn,Q22979891
+7571,Bahnen der Stadt Monheim,Q800344
+7678,Märkische Verkehrsgesellschaft,Q1957453
+7812,Busverkehr Ruhr-Sieg,Q1017826
+7931,Verkehrsgesellschaft Untermain,Q1777393
+796,Berliner Verkehrsbetriebe,Q99633
+7979,Stadtverkehr Euskirchen,Q1791356
+7980,Stadtverkehr Hürth,Q2328330
+8042,Demmelmair,Q71560891
+8071,Haslach Bus,Q1588472
+810,WestfalenBahn,Q2024025
+13291,WestfalenBahn,Q2024025
+8137,Jozi-Reisen,Q1372336
+8583,Uckermärkische Verkehrsgesellschaft,Q2472939
+8653,Stadtwerke Rüsselsheim,Q2328607
+8655,Stadtwerke Gießen,Q15848844
+8672,Transdev Rhein-Main,Q2513198
+8722,Stadtwerke Neu-Isenburg,Q15848850
+8730,In-der-City-Bus,Q1652183
+8767,Maintal Mobil,Q1672994
+8865,Nahverkehrsgesellschaft Jerichower Land,Q133283147
+8872,Leipziger Verkehrsbetriebe,Q884166
+8879,Halberstädter Verkehrs-GmbH,Q15112073
+8884,Stendalbus,Q61875530
+8885,Omnibusbetrieb Saalekreis,Q1607156
+8886,Verkehrsgesellschaft Südharz,Q2516298
+9316,PaderSprinter,Q1239904
+9338,wupsi GmbH,Q151357
