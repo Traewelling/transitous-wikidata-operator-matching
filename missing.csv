@@ -8,11 +8,7 @@ motis_id,name
 10253,Bus NVW (Walz)
 10256,Verkehrsgesellschaft Vorpommern-Rügen
 10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
-10273,Verkehrsunternehmen Andreas Schröder
-10278,RVG Regionalverkehr Gera
 10281,RB-Gesellschaft UHK mbH
-10283,Jenaer Nahverkehr GmbH
-10284,JES Verkehrsgesellschaft mbH
 10285,Personenverkehrsgesellschaft mbH Weimarer Land
 10287,Stadtwirtschaft Weimar GmbH
 10288,Thüringerwaldbahn und Straßenbahn Gotha GmbH
@@ -24,13 +20,9 @@ motis_id,name
 10300,Werrabus
 10310,Omnibusbetrieb Lust
 10353,BördeBus Verkehrsgesellschaft mbH
-10354,PVG Burgenlandkreis
-10357,Dessauer Verkehrsgesellschaft
 10358,Dessauer Verkehrs- und Eisenbahngesellschaft
-10359,Harzer Verkehrsbetriebe
 10368,PVGS Altmarkkreis Salzwedel
 1037,Koiviston Auto Länsi Oy
-10382,vogtlandbahn - Die Länderbahn GmbH DLB
 104,S.G.M. S.p.A.
 1040,Vr
 1042,Salon Tilausmatkat Oy
@@ -41,25 +33,16 @@ motis_id,name
 1057,Valkeakosken Liikenne Oy
 1062,Savonlinja Oy
 1065,Koiviston Auto Jyväskylä Oy
-10705,Regionale Verkehrsbetriebe Schaffhausen
 1071,RENFE OPERADORA
 1077,Mika K. Niskanen Oy
 10837,alex - Die Länderbahn GmbH DLB
-10846,SDG Sächsische Dampfeisenbahngesellschaft mbH
-10847,Bentheimer Eisenbahn
-10851,City-Bahn Chemnitz
 10858,Rurtalbahn
 1086,OSL / Koiviston Auto Oulu Oy
-10861,EVB ELBE-WESER GmbH
-10865,Freiberger Eisenbahngesellschaft
-10875,Harzer Schmalspurbahn
 10882,Stadtbahn Karlsruhe SEV
-10887,Berchtesgadener Land Bahn
 10890,trilex-express - Die Länderbahn GmbH DLB
 10892,trilex  - Die Länderbahn GmbH DLB
 10894,REGIOBAHN
 1090,"Hangon liikenne, Friman&Co"
-10904,Mecklenburgische Bäderbahn Molli
 10905,Norddeutsche Eisenbahn Gesellschaft
 1091,Oy Amper&Wikström Ab
 10912,NEB Niederbarnimer Eisenbahn
