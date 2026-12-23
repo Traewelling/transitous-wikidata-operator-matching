@@ -6,21 +6,17 @@ motis_id,name
 1000,Helsingin seudun liikenne
 10252,Bus Hassis
 10253,Bus NVW (Walz)
-10256,Verkehrsgesellschaft Vorpommern-Rügen
 10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
 10281,RB-Gesellschaft UHK mbH
 10285,Personenverkehrsgesellschaft mbH Weimarer Land
 10287,Stadtwirtschaft Weimar GmbH
 10288,Thüringerwaldbahn und Straßenbahn Gotha GmbH
 10289,Ilmenauer Omnibusverkehr
-10291,Kombus
 10292,MBB GmbH
 10297,SNG Suhl
 10298,VWG Sömmerda
-10300,Werrabus
 10310,Omnibusbetrieb Lust
 10353,BördeBus Verkehrsgesellschaft mbH
-10358,Dessauer Verkehrs- und Eisenbahngesellschaft
 10368,PVGS Altmarkkreis Salzwedel
 1037,Koiviston Auto Länsi Oy
 104,S.G.M. S.p.A.
@@ -49,11 +45,9 @@ motis_id,name
 10919,Nordbahn Eisenbahngesellschaft
 1092,Turun Tilausliikenne Oy
 10923,oberpfalzbahn - Die Länderbahn GmbH DLB
-10924,Sächsisch-Oberlausitzer Eisenbahngesellschaft
 10927,Hanseatische Eisenbahn GmbH
 1093,Rolly Uusimaa Oy
 10959,Daadetalbahn
-10966,erixx
 10968,Adler-Schiffe
 1097,Vekka liikenne Oy
 10971,Bayerische Zugspitzbahn
@@ -67,7 +61,6 @@ motis_id,name
 11021,Stadtverkehr Lindau
 11026,ASEAG Netliner
 11046,Hessische Landesbahn GmbH
-11049,Eurobahn
 11076,Kein Bereich
 1113,Bus Travel Oy Reissu Ruoti
 1122,Savonlinja
@@ -89,7 +82,6 @@ motis_id,name
 11761,VVB Völklinger Verkehrsbetriebe GmbH
 1177,A Kyllönen Oy
 1180,SBV Janßen GmbH & Co. KG
-1185,Schrage Reisen
 11901,Stadtverkehr Aschaffenburg
 11926,Kahlgrund VG
 11941,SWL
@@ -119,7 +111,6 @@ motis_id,name
 12049,Jacobs Reisedienst
 1205,OnniBus
 12055,KVG Stade GmbH & Co. KG
-12062,Lüchow-Schmarsauer Eisenbahn
 12071,Verkehrsgemeinschaft Grafschaft Bentheim
 12076,RegioBus Hannover GmbH
 12083,Stadtverkehr Eckernförde
@@ -127,7 +118,6 @@ motis_id,name
 12085,Stadtwerke Lübeck Mobil GmbH
 12086,Stadtwerke Emden GmbH
 12088,SWN Stadtwerke Neumünster GmbH
-12089,Sylter Verkehrsgesellschaft
 12093,Transdev Nord GmbH
 12097,Verkehrsbetriebe Wesermarsch GmbH
 12098,Verkehrsgemeinschaft Emsland-Süd
@@ -135,9 +125,7 @@ motis_id,name
 12102,Reisebüro Schmidt
 12104,Verkehrsbetriebe Kreis Plön GmbH
 12105,Verkehrsgesellschaft Landkreis Gifhorn mbH
-12109,Schrage Reisen
 12113,Verkehrsbetriebe Schleswig-Flensburg GmbH
-12114,Verkehr und Wasser GmbH (VWG)
 12115,Stadtwerke Verkehrsbetriebe Wilhelmshaven GmbH
 12118,Wolfsburger Verkehrs-GmbH
 1212,"Hangö Trafik, Friman & Co - Hangon Liikenne, Friman & Co"
@@ -151,15 +139,12 @@ motis_id,name
 12211,Rheinbahn MetroBus
 12216,Heidekreis
 12219,Willy Hummert Omnibusverkehr GmbH
-12236,rebus
 12277,Stadtwerke Rodgau1
 1231,FRS Finland Oy
 1235,Finnair
-1249,Bentheimer Eisenbahn
 12521,Regionalverkehre Start Deutschland GmbH Mitteldeutschland
 126,W. Giese Nachf. Omnibusbetrieb GmbH
 12634,Ceske Drahy
-12638,NordWestBahn
 12683,Regionalverkehre Start Deutschland GmbH Unterelbe
 12721,Ehard
 12722,VGN Kraus Reisen
@@ -169,12 +154,10 @@ motis_id,name
 12782,Kieler Verkehrsgesellschaft mbH
 12784,Schlepp- und Fährgesellschaft Kiel mbh (SFK)
 12842,HarzBus GbR
-12856,die linie
 12879,WestVerkehr GmbH
 12882,Hartmann
 12883,Scherer Reisen Omnibus Gesellschaft mbH
 12886,Komm mit
-12894,Schwäbische Alb-Bahn
 12896,Verkehrsgemeinschaft Landkreis Gotha GbR
 12914,Norddeutsche Verkehrsbetriebe NF Mitte
 12916,Fähre Weiße Flotte
@@ -192,7 +175,6 @@ motis_id,name
 13112,Westliche Wälder 01
 13116,Wirtschaftsbetrieb Bad Hersfeld
 13122,TRI Train Rental GmbH
-13137,Verkehrsgesellschaft Landkreis Osnabrück
 13142,Verkehrsunternehmen Wartburgmobil VUW gkAöR
 13151,Bayer
 13181,Tempus mobil
@@ -200,7 +182,6 @@ motis_id,name
 13277,Eisenbahnen und Verkehrsbetriebe Elbe-Weser GmbH
 13279,Reisedienst von Rahden GmbH & Co. KG
 13287,Tschechische Republik (Sonstige)
-13291,WestfalenBahn
 133,Reisedienst von Rahden GmbH & Co. KG
 13327,RBA Dillingen
 13351,Personen- und Reiseverkehrs GmbH Greiz
@@ -216,7 +197,6 @@ motis_id,name
 13478,Expressbus Relex1
 13479,Alb-Donau-Kreis1
 13481,Andre-Touristk
-13502,Vetter Verkehrsbetriebe
 13511,OVF
 13513,Martin Regionalbus
 13521,Regionalverkehr Oberbayer (überregional)
@@ -231,7 +211,6 @@ motis_id,name
 13643,Stadtbus Singen (Htw)
 13646,Freizeitverkehr
 13653,Stadtverkehr Fürth
-13654,Schmetterling Reisen
 13655,Erlanger Stadtverkehr
 13664,Hetzler & Pfadt vorher Viabus
 13677,Reicheneder
@@ -306,7 +285,6 @@ motis_id,name
 14417,Busbetrieb Piehler GmbH & Co. KG
 14419,Omnibusbetrieb Herzum
 14420,Regionalverkehr Westsachsen GmbH
-14422,Stadtverkehr Friedrichshafen
 14427,Mittelhaardt Nahverkehrsgesellschaft mbH
 14432,OstalbMobil
 14437,Die Länderbahn GmbH
@@ -366,7 +344,6 @@ motis_id,name
 164,Albus
 165,Albus (SVG beauftragt)
 1655,Eisenbahnen und Verkehrsbetriebe Elbe-Weser GmbH(Bahndaten)
-1750,Verkehrsbetriebe Bachstein
 1850,Heidekreis
 1855,Willy Hummert Omnibusverkehr GmbH
 1935,Omnibus-Nahverkehrs-Service
@@ -377,13 +354,10 @@ motis_id,name
 2085,Busreisen Andreesen Morten GmbH & Co. KG
 2115,Gebken Reisen GmbH
 2116,Hutfilters Reisedienst GmbH & Co.
-2150,Verkehrsgesellschaft Landkreis Osnabrück
-2156,eurobahn
 22002,Intersul
 22003,Internorte
 22004,Transcarioca
 22005,Santa Cruz
-2205,Personenverkehrsgesellschaft Altmarkkreis Salzwedel mbH
 2240,Reisebüro Winkelmann GmbH
 2305,Reisebüro Beckermann
 232,Rhäzüns-Feldis/Veulden
@@ -403,7 +377,6 @@ motis_id,name
 2575,Kalmer Reisen GmbH
 258,WestVerkehr GmbH
 259,Verkehrsgemeinschaft Grafschaft Bentheim
-2606,Weihrauch Uhlendorff GmbH
 2607,Regiobus Uhlendorff GmbH & Co. KG
 261,Hallandstrafiken
 2610,Ilmebahn GmbH
@@ -427,7 +400,6 @@ motis_id,name
 3025,Reisebüro Schmidt
 3030,MEW Mobilitätszentrale Elbe-Weser
 3035,AM Bus
-3086,BördeBus Verkehrsgesellschaft
 313,Fischwenger
 315,Vy Tåg
 318,DSB S-tog
@@ -529,7 +501,6 @@ motis_id,name
 50-1-OId_CX-ABLO,Transport UK
 50-1-OId_DIA-DIAM,Diamond Bus
 50-1-OId_DLR-LDLR,London Docklands Light Railway - TfL
-50-1-OId_FLIX-FLIX,FlixBus
 50-1-OId_GLAR-GLAR,Green Line (operated by Arriva)
 50-1-OId_IPSW-IPSW,Ipswich Buses
 50-1-OId_LI-LIBC,Stagecoach London
@@ -611,7 +582,6 @@ motis_id,name
 637,Boden Stadstrafik
 662,Dr. Richard -Standort Oberösterreich
 6750,OSL / Koiviston Auto Oulu Oy
-685,Lüchow-Schmarsauer Eisenbahn
 690,Nordhessischer Verkehrsverbund
 7031,Aroser Verkehrsbetriebe
 706,Sabinchen Touristik GmbH
@@ -630,7 +600,6 @@ motis_id,name
 744,Wels Linien GmbH
 7493,Rurseeschifffahrt
 75,RD Ardennes Métropole
-751,Hanseatische Eisenbahn
 7539,STVP
 7546,Buchmann
 7548,Ehrmann
@@ -640,13 +609,11 @@ motis_id,name
 7553,Müller
 7554,Isny
 7558,Volk
-7571,Bahnen der Stadt Monheim
 7572,Mülheimer Verkehrsgesellschaft
 7573,Busverkehr Rheinland
 7589,Landkreis Cham
 7593,Calw VPC
 7599,Stadtwerke Biberach
-760,Astuce
 7600,Klemens Diesch
 7601,Diesch GmbH
 7606,BBS Schapfl
@@ -671,7 +638,6 @@ motis_id,name
 7662,Hagener Straßenbahn AG Bus
 7664,Busverkehr Nordschwarzwald GmbH
 7669,Bus VERA
-7678,Märkische Verkehrsgesellschaft
 7680,MVG Shuttelverkehr FH Iserlohn
 7681,MVG ALF/AST Verkehr
 7688,ExpressBus
@@ -702,7 +668,6 @@ motis_id,name
 7809,RLG Hochsauerlandkreis
 781,Lange
 7810,RLG Kreis Soest
-7812,Busverkehr Ruhr-Sieg
 7813,Stadtwerke Münster
 7814,Veelker GmbH & Co. KG
 7815,Verkehrsbetriebe Hamm
@@ -736,7 +701,6 @@ motis_id,name
 7921,Stadtwerke Eberbach
 7922,Stadtwerke Lampertheim
 793,Busbetrieb Olten-Gösgen-Gäu
-7931,Verkehrsgesellschaft Untermain
 7932,Verkehrsgesellschaft Gersprenztal/Sauter
 7933,Verkehrsbetriebe Leininger Land/Behles
 7935,Reisedienst Walter Müller Biblis
@@ -747,7 +711,6 @@ motis_id,name
 7956,ORN im RNN
 7958,Stadtverkehr Bingen
 7959,Stadtwerke Kaiserslautern
-796,Berliner Verkehrsbetriebe
 7960,Stadtwerke Pirmasens
 7961,Stadtwerke Zweibrücken
 7972,RSVG
@@ -757,8 +720,6 @@ motis_id,name
 7976,Bergisch Gladbach
 7977,Wermelskirchen
 7978,REVG
-7979,Stadtverkehr Euskirchen
-7980,Stadtverkehr Hürth
 7981,Stadtverkehr Brühl
 7987,Stadtverkehr SHA
 7988,Röhler
@@ -774,9 +735,7 @@ motis_id,name
 8032,NEW mobil und aktiv Mönchengladbach GmbH
 8036,Jägle
 8037,Seitz
-8042,Demmelmair
 8046,Egenberger
-805,Verkehrsbetrieb LIECHTENSTEINmobil
 8051,Osterrieder
 8054,BBS Brandner (VMK)
 8056,BBS Verkehrs Ges. (VMK)
@@ -790,13 +749,11 @@ motis_id,name
 8068,Stadtverkehr Memmingen/Angele
 8069,Berchtold
 807,Automobildienst SZU
-8071,Haslach Bus
 8072,Stadtbus Kempten
 8074,Schattmeier
 8077,Schweighart
 8086,Schwabenbus Dillingen
 8087,Landkreis Rottal
-810,WestfalenBahn
 8106,Regensburger Verkehrsbetrieb
 8108,Stadtverkehr Schwandorf (WiesBus)
 811,Autobus AG Liestal
@@ -809,7 +766,6 @@ motis_id,name
 8125,Rhein-Mosel Verkehrsgesellschaft mbH
 813,AFA Bus AG
 8136,Müller-Kylltal
-8137,Jozi-Reisen
 814,RegionAlps Bus
 8140,Stadtverkehr Tübingen GmbH
 8141,Kreisverkehrsbetrieb Sigmaringen
@@ -844,7 +800,6 @@ motis_id,name
 827,Städtische Verkehrsbetriebe Bern
 832,Autobetrieb Weesen-Amden
 834,Service d'automobiles TPF
-838,Flixbus
 839,Zugerland Verkehrsbetriebe
 841,Auto AG Schwyz
 846,regiobus Potsdam Mittelmark GmbH
@@ -855,7 +810,6 @@ motis_id,name
 8576,Verkehrsbetriebe Brandenburg an der Havel GmbH
 858,Autolinee Regionali Luganesi
 8581,Schöneicher Rüdersdorfer Straßenbahn GmbH
-8583,Uckermärkische Verkehrsgesellschaft
 8584,Havelbus Verkehrsgesellschaft mbH
 8585,Cottbusverkehr GmbH
 8586,Busverkehr Oder-Spree GmbH
@@ -873,9 +827,6 @@ motis_id,name
 8648,Omnibusbetrieb Heuser GmbH
 8649,Becker und Bender Busverkehr GbR
 865,Autoverkehr RhB
-8653,Stadtwerke Rüsselsheim
-8654,Erfurter Bahn
-8655,Stadtwerke Gießen
 8659,Magistrat der Stadt Homburg v.d.H.
 8660,HEAG mobiBus GmbH + Co. KG
 8661,Stadt Friedrichsdorf
@@ -883,7 +834,6 @@ motis_id,name
 8666,LNG Fulda
 8669,Offenbacher Verkehrsbetriebe GmbH
 8671,Omnibusbetrieb Winzenhöler GmbH + Co. KG
-8672,Transdev Rhein-Main
 8674,ALV Vogelsberg
 8675,Hanauer Straßenbahn GmbH
 8678,Verkehrsges. Gersprenztal
@@ -897,9 +847,7 @@ motis_id,name
 8709,Medenbach Traffic GmbH
 8719,ALV Oberhessen
 8721,Wetzlarer Verkehrsbetriebe und Reisebüro GmbH
-8722,Stadtwerke Neu-Isenburg
 873,Regionalbus Lenzburg
-8730,In-der-City-Bus
 8733,Stadtverkehr Limburg
 8736,Verkehrsgesellschaft Lahn-Dill-Weil mbH (LDK)
 8738,RhönEnergie Bus GmbH
@@ -916,21 +864,13 @@ motis_id,name
 876,Transports publics Vevey-Montreux-Chillon-Villeneuve
 8760,Stroh Busverkehr GmbH
 8766,VGO Friedberg
-8767,Stadtverkehr Maintal
 881,Transports Publics Genevois
 882,Stadtbus Winterthur
 885,Verkehrsbetriebe der Stadt St.Gallen
 8857,PNVG Merseburg-Querfurt
 8861,Nordsachsen Mobil
-8865,Nahverkehrsgesellschaft Jerichower Land
 8871,KVG Salzland
-8872,Leipziger Verkehrsbetriebe
-8875,Harzer Schmalspurbahnen
-8879,Halberstädter Verkehrs-GmbH
 8882,Vetter GmbH
-8884,Stendalbus
-8885,Omnibusbetrieb Saalekreis
-8886,Verkehrsgesellschaft Südharz
 8888,THÜSAC
 8889,Regionalbus Leipzig GmbH
 889,Verkehrsbetriebe Biel
@@ -960,8 +900,6 @@ motis_id,name
 9276,HLB Bus GmbH
 9281,mobus Märkisch-Oderland Bus GmbH
 9282,ARGE prignitzbus
-9316,Padersprinter
-9338,wupsi GmbH
 94,RegioBus Steiermark
 9421,Pfiffibus
 9441,Stadt-Bus-Verkehr Straubing
@@ -975,7 +913,6 @@ motis_id,name
 9616,Fritz Behrendt OHG2
 9620,regiobus Potsdam Mittelmark GmbH
 9641,ESE Verkehrsgesellschaft mbH
-969,eurobahn
 976,Niederbarnimer Eisenbahngesellschaft GmbH
 9999,GRK Rail Oy
 ALEOP_72,Aléop en Sarthe
@@ -1022,7 +959,6 @@ EBS,EBS
 EC,Easyjet Europe
 ENV,Envia
 Fablio,Keolis chateau-thierry
-FLI:Authority:FlixMobility,FlixBus
 FLT:Authority:FLT,Flytoget
 FR,RYANAIR
 FR:Authority::7A842934-E342-4D4F-AF8D-8B4C404FFBC4:,Conseil Régional Auvergne - Rhône-Alpes
@@ -1046,10 +982,8 @@ INN:Authority:INN_ID,Innlandstrafikk
 ISERE:Operator:d92e5b0a-96fe-42a8-bfb0-63ae57403922,REGION - cars Région Isère
 KD,KEOLIS DIJON
 KEOL,KEOLIS AMIENS
-Keolis,Keolis
 Keolis Secteur Alsace,Keolis Secteur Alsace
 L,TEC Liège - Verviers
-LA_ROCHE_SUR_YON:Operator:5,Impulsyon
 LAVAL:Operator:1,TUL
 LER,LER ! ZOU
 MB,Metrobús
@@ -1128,7 +1062,6 @@ OP49,Stagecoach Midlands
 OP5,Llew Jones
 OP50,Arriva Herts and Essex
 OP5050,National Express
-OP5051,FlixBus
 OP512,Stagecoach Bluebird
 OP528,West Coast Motors
 OP53,Stagecoach London
@@ -1190,9 +1123,7 @@ RTM,RTM
 RTP,Red de Transporte de Pasajeros
 RUT:Authority:RUT,Ruter
 SAM:Authority:300,Öresundståg
-sbg034,Südbadenbus
 SEM,Mobilités M - Tag
-SIBRA,SIBRA
 SJV:Authority:SJV,SJ
 SKY:Authority:SKY,Skyss
 SNCF,TER BreizhGo
@@ -1210,7 +1141,6 @@ TER,SNCF / TER
 TESO,TESO
 TGL,TGL
 THALYS,Thalys
-TI,Trenitalia
 TID:Authority:TID,Tide AS
 TPERBO,TPER spa
 TRANSDEV,Transdev
